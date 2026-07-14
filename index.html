@@ -1,14 +1,64 @@
-
 <!DOCTYPE html>
-<html>
-  <head>
-    <meta charset="utf-8">
-    <title>Change Calculator</title>
-  </head>
-  <body>
-    <!-- Write your markup here -->
+<html lang="en">
 
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Change Calculator</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <main>
+    <article class="title">
+      <img
+        src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRjqm2PzhARH8xUTv5lrAmUOQqvJw5lbOIMQ1qahmqhnA&s=10" />
+      <h1>Change Calculator</h1>
+      <img
+        src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRjqm2PzhARH8xUTv5lrAmUOQqvJw5lbOIMQ1qahmqhnA&s=10" />
+    </article>
+    <hr>
+    <section class="fillcontainer">
+      <input id="amount-due" type="text" placeholder="amount due">
+      <input id="amount-received" type="text" placeholder="amount received">
+    </section>
+    <section class="button">
+      <button id="calculate-change">Calculate Change</button>
+    </section>
+    <p class="item0" id="totalChange"></p>
+    <div class="resultscontainer">
+      <article class="item1">
+        <p id="twenties-output"></p><img
+          src="https://png.pngtree.com/png-vector/20220617/ourmid/pngtree-20-dollar-bill-isolated-background-sales-vector-png-image_144140.jpg" />
+      </article>
+      <article class="item2">
+        <p id="tens-output"></p> <img
+          src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRGzi51_VgoWv-Xr7cJqRV1YpBP2RaNTUkK2c9ofur1tQ&s=10" />
+      </article>
+      <article class="item3">
+        <p id="fives-output"></p> <img
+          src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ1p0R20avICQ6JNdEQ5BK4hkTt_4GZ-yV1wL2ktqvLt1oteoc6sL3A2Tg&s=10" />
+      </article>
+      <article class="item4">
+        <p id="dollars-output"></p> <img
+          src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQF2cU3oJak0C8VxWupkNvX6214hZ9-L6XVcrbslgGcdMsiinGMYtdd6EXe&s=10" />
+      </article>
+      <article class="item5">
+        <p id="quarters-output"></p> <img src="quarter.png" />
+      </article>
+      <article class="item6">
+        <p id="dimes-output"></p> <img src="dime.png" />
+      </article>
+      <article class="item7">
+        <p id="nickels-output"></p> <img src="nickel.png" />
+      </article>
+      <article class="item8">
+        <p id="pennies-output"></p> <img src="penny.png" />
+      </article>
+    </div>
     <!-- Don't forget to add your <script> tag here -->
+    <script src="main.js" charset="utf-8"></script>
+  </main>
+</body>
 
-  </body>
 </html>
