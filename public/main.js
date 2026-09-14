@@ -2,7 +2,7 @@
 function handleClickEvent() {
     let amountDue = Number(document.getElementById("amount-due").value);
     let amountReceived = Number(document.getElementById("amount-received").value);
-    let change = (amountReceived - amountDue) * 100;
+    let change = Math.round((amountReceived - amountDue) * 100);
     document.getElementById("totalChange").textContent = `Customer is owed $${(change / 100).toFixed(2)
         } `;
     let twenties = Math.floor(change / 2000);
@@ -21,10 +21,10 @@ function handleClickEvent() {
     change %= 5;
     let p = Math.round(change);
     document.getElementById("twenties-output").textContent = twenties + " Twenties";
-        document.getElementById("tens-output").textContent = tens + " Tens";
-        document.getElementById("fives-output").textContent = fives + " Fives";
-        document.getElementById("dollars-output").textContent = dollars + " Dollars";
-        document.getElementById("quarters-output").textContent = q + " quarters";
+    document.getElementById("tens-output").textContent = tens + " Tens";
+    document.getElementById("fives-output").textContent = fives + " Fives";
+    document.getElementById("dollars-output").textContent = dollars + " Dollars";
+    document.getElementById("quarters-output").textContent = q + " quarters";
     document.getElementById("dimes-output").textContent = d + " dimes";
     document.getElementById("nickels-output").textContent = n + " nickels";
     document.getElementById("pennies-output").textContent = p + " pennies";
